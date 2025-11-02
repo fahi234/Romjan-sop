@@ -1,0 +1,14 @@
+.email‑link {
+  display: inline‑block;
+  background‑color: #27ae60; /* শাপে পছন্দের রঙ দিন */
+  color: #ffffff;
+  text‑decoration: none;
+  font‑size: 16px;
+  font‑weight: bold;
+  padding: 12px 24px;
+  border‑radius: 4px;
+  transition: color 0.3s ease;
+}
+.email‑link:hover {
+  background‑color: #1e8449; /* হোভার করার সময় রঙ পরিবর্তন */
+}
